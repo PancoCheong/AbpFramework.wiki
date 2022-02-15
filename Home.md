@@ -5,6 +5,8 @@ This code is created by following the tutorial on Youtube, with some modificatio
 # Learn Framework
 
 **Lets Build the BookStore Application**
+
 _Using Angular and Entity Framework_
+
 https://www.youtube.com/watch?v=s50VT-kn1fE&list=PL_io2lfQt2V0f-IfoKwA3pql8C4oiIYoE&index=1
 
